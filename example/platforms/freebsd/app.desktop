@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=preference_example
+Icon=preference_example
+Exec=preference_example
+Terminal=false
+Categories=Utility;

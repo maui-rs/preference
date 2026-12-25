@@ -1,0 +1,32 @@
+[package]
+name = "preference_example"
+version = "1.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata.maui]
+org = "rs.maui"
+icon = "assets/icon.png"
+
+[package.metadata.maui.window]
+width = 720
+height = 600
+
+[features]
+devtools = ["preference/devtools"]
+
+[dependencies]
+anyhow = "1"
+maui = { version = ">=0.9.14", features = ["plugins"] }
+maui_platform = ">=0.9.14"
+preference = { path = ".." }
+
+[build-dependencies]
+maui_build = ">=0.9.14"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
+[workspace]
