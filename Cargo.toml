@@ -1,0 +1,43 @@
+[package]
+name = "preference"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.97"
+description = "Typed, persistent application preferences and cached stores for MAUI"
+license = "MIT"
+homepage = "https://maui.rs"
+repository = "https://github.com/maui-rs/preference"
+keywords = ["maui", "preferences"]
+exclude = ["/example", "/.github"]
+
+[package.metadata.maui]
+org = "rs.maui"
+
+[package.metadata.maui.plugin.android]
+dependencies = ["androidx.datastore:datastore-preferences:1.1.7", "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1"]
+
+[features]
+devtools = ["dep:maui"]
+
+[dependencies]
+maui = { version = ">=0.9.14", default-features = false, features = ["plugins"], optional = true }
+maui_plugin = { version = ">=0.9.14", features = ["host"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+async-lock = "3"
+
+[target.'cfg(any(target_os="windows", target_os="freebsd", all(target_os="linux",not(target_env="ohos"))))'.dependencies]
+dirs = "6"
+blocking = "1"
+tempfile = "3"
+
+[target.'cfg(all(target_arch="wasm32",target_os="unknown"))'.dependencies]
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+js-sys = "0.3"
+
+[dev-dependencies]
+futures-lite = "2"
+
+[workspace]
