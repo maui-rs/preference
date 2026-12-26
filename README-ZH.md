@@ -2,7 +2,7 @@
 
 [English](https://github.com/maui-rs/preference/blob/main/README.md) · 简体中文
 
-为 [MAUI](https://maui.rs) 应用保存少量设置，支持布尔值、64 位有符号整数、浮点数、字符串和字符串列表。
+保存应用设置，支持布尔值、64 位有符号整数、浮点数、字符串和字符串列表。
 
 ## 开始使用
 

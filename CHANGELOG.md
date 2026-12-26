@@ -1,3 +1,7 @@
+## 1.0.1
+
+- Stop waiting for pending reads and writes on unload and preserve platform errors on failure.
+
 ## 1.0.0
 
 - Added typed settings, batch updates and named stores.

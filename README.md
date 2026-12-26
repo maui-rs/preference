@@ -2,7 +2,7 @@
 
 English · [简体中文](https://github.com/maui-rs/preference/blob/main/README-ZH.md)
 
-Store small settings in [MAUI](https://maui.rs). Read and write booleans, signed 64-bit integers, floating-point values, strings and lists of strings.
+Store app preferences. Read and write booleans, signed 64-bit integers, floating-point values, strings and lists of strings.
 
 ## Getting started
 
