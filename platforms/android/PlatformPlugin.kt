@@ -108,7 +108,7 @@ object PlatformPlugin {
                 }
                 done(output, null)
             } catch (e: Exception) {
-                done(null, e.toString())
+                done(null, MauiPluginHost.failure(e))
             }
         }
     }
